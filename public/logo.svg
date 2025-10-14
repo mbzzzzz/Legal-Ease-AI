@@ -1,0 +1,25 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="LegalEase AI Logo">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6C4CFF"/>
+      <stop offset="100%" stop-color="#5227FF"/>
+    </linearGradient>
+    <linearGradient id="lg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8C72FF"/>
+      <stop offset="100%" stop-color="#5227FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Mast -->
+  <rect x="120" y="70" width="16" height="96" rx="8" fill="url(#lg)"/>
+  <!-- Arms -->
+  <rect x="64" y="72" width="128" height="16" rx="8" transform="rotate(15 64 72)" fill="url(#lg2)" opacity="0.9"/>
+  <rect x="64" y="72" width="128" height="16" rx="8" transform="rotate(-15 64 72)" fill="url(#lg2)" opacity="0.9"/>
+  <!-- Base -->
+  <rect x="96" y="168" width="64" height="14" rx="7" fill="url(#lg)"/>
+  <!-- Left scale -->
+  <path d="M76 108 L52 156 H100 L76 108 Z" fill="#E6E2FF" stroke="#C7BEFF"/>
+  <!-- Right scale -->
+  <path d="M180 108 L156 156 H204 L180 108 Z" fill="#E6E2FF" stroke="#C7BEFF"/>
+</svg>
+
+
